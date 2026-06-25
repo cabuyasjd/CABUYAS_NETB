@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventario Cabuyas JD</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #fff;
+        }
+        header {
+            background: rgba(0,0,0,0.6);
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            letter-spacing: 2px;
+        }
+        nav {
+            background: #0d1b2a;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #ffd700;
+        }
+        main {
+            padding: 40px;
+            text-align: center;
+        }
+        main h2 {
+            margin-bottom: 20px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            margin: 10px;
+            background: #ffd700;
+            color: #000;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background: #ffa500;
+        }
+        footer {
+            background: rgba(0,0,0,0.6);
+            text-align: center;
+            padding: 15px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Inventario Cabuyas JD</h1>
+        <p>Gestión eficiente y moderna de tu inventario</p>
+    </header>
+    <nav>
+        <a href="index.jsp">Inicio</a>
+        <a href="CabuyasServlet">Inventario</a>
+        <a href="#">Reportes</a>
+        <a href="#">Configuración</a>
+    </nav>
+    <main>
+        <h2>Bienvenido al sistema</h2>
+        <p>Selecciona una opción para comenzar:</p>
+        <a href="CabuyasServlet" class="btn">Acceder al Inventario</a>
+        <a href="#" class="btn">Ver Reportes</a>
+    </main>
+    <footer>
+        <p>&copy; 2026 Proyecto Cabuyas JD - SENA</p>
+    </footer>
+</body>
+</html>
+
